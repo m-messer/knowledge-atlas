@@ -29,15 +29,21 @@ Read the `modes` line and the three bundle paths in the output. If the output ha
     the `shared (external)` path from the output. It uses the org root from
     `$KAT_HOME/shared.tsv` and the optional folder name in column 3 of
     `routing.tsv`.
-  - `private`: nobody else sees it. Write to the kat overlay
-    `$KAT_HOME/.okf/<repo-path>`.
+  - `private`: nobody else sees it. Write to the `private (kat)` path from the output.
+    It is the folder in column 5 of `routing.tsv` (private-dir, for example
+    `research/my-project`), or `$KAT_HOME/.okf/<repo-path>` when column 5 is empty.
+    Several repos can share a private-dir folder. Put facts about one repo in a file
+    named after that repo.
 
   If the audience is not clear, ask the user.
 - If the mode is `ignore`, do not capture. Stop.
 - If `routing.tsv` has no line for the repo, ask the user which modes apply. Add the
   line (`<repo-path>\t<modes>`), then capture. If you must guess, use `private`. If
   the shared bundle already has a folder for this repo under another name, add that
-  name as a third column (`<repo-path>\t<modes>\t<shared-dir>`).
+  name as a third column (`<repo-path>\t<modes>\t<shared-dir>`). If the user groups
+  private knowledge by kind of work, ask which folder the repo belongs in and put it
+  in column 5 (`<repo-path>\t<modes>\t<shared-dir>\t<note>\t<private-dir>`). Leave
+  columns 3 and 4 empty if they are not needed.
 
 Org-level facts (relationship, rates, stakeholders) are always private. Write them to
 `$KAT_HOME/.okf/<org>/`. Write facts that apply to all orgs to `$KAT_HOME/.okf/core/`.

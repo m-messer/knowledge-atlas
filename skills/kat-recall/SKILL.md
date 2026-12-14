@@ -23,7 +23,8 @@ The output gives these lines for the repo:
 - `repo (in-repo)`: the repo's own `.okf/`.
 - `shared (external)`: the external bundle for coworkers. It applies only to repos
   with the `shared` mode.
-- `private (kat)`: the kat overlay `$KAT_HOME/.okf/<repo-path>`.
+- `private (kat)`: the repo's folder in the kat overlay. It is column 5 of
+  `routing.tsv` (private-dir) if set, else `$KAT_HOME/.okf/<repo-path>`.
 - `modes`: the modes from `$KAT_HOME/routing.tsv`.
 - `worktree of`: the main checkout. This line is there only in a linked worktree.
   Routing then uses the main checkout.

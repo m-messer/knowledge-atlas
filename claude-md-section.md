@@ -11,7 +11,7 @@ Keep this file and the copy in ~/.claude/CLAUDE.md in sync.
 
 ## Knowledge Atlas (kat)
 
-Private OKF knowledge hub at `$KAT_HOME` (default `~/dev/kat`), short name **kat**. Repos live under `$KAT_SRC_ROOT` (default `~/dev`). Knowledge for a repo under `$KAT_SRC_ROOT/` can live in three OKF bundles: the repo's own `.okf/` (`repo` mode), an external coworker-shared bundle (`shared`), or the private kat overlay `$KAT_HOME/.okf/<repo-path>` (`private`). Per-repo modes are in `$KAT_HOME/routing.tsv`. Shared-bundle roots are in `$KAT_HOME/shared.tsv`.
+Private OKF knowledge hub at `$KAT_HOME` (default `~/dev/kat`), short name **kat**. Repos live under `$KAT_SRC_ROOT` (default `~/dev`). Knowledge for a repo under `$KAT_SRC_ROOT/` can live in three OKF bundles: the repo's own `.okf/` (`repo` mode), an external coworker-shared bundle (`shared`), or the private kat overlay `$KAT_HOME/.okf/<repo-path>`, or the folder in column 5 of `routing.tsv` when set (`private`). Per-repo modes are in `$KAT_HOME/routing.tsv`. Shared-bundle roots are in `$KAT_HOME/shared.tsv`.
 
 When you work in any repo under `$KAT_SRC_ROOT/` (except `$KAT_HOME` itself), **consult the OKF bundles that apply** before you answer or code. The SessionStart hook surfaces them. You can also run `"${KAT_HOME:-$HOME/dev/kat}/bin/kat-resolve.sh" [dir]`. Prefer captured knowledge over training data.
 

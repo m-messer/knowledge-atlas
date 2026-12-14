@@ -47,6 +47,13 @@ use another folder name, put it in the optional third column of `routing.tsv`. F
 example, with `acme-mobile-app` in that column, `acme/mobile` maps to
 `~/dev/acme-kat/.okf/acme-mobile-app`.
 
+For the `private` mode, the overlay mirrors the repo path by default. To group your
+private knowledge another way, for example by kind of work, put a folder in the
+optional fifth column of `routing.tsv`. It is relative to kat's `.okf/`. For example,
+with `research/paper` in that column, `acme/paper-analysis` maps to
+`~/dev/kat/.okf/research/paper`. Several repos can share one folder. Column 4 is a
+free-text note that the resolver shows next to the modes.
+
 Concepts for coworkers that span several repos of the org go at the root of the
 external bundle. A bundle repo can also hold other work, for example a plugin
 marketplace. The kat-capture skill commits only `.okf` files, and only on the default
@@ -58,7 +65,7 @@ over-sharing.
 
 ## Layout
 
-kat's bundle mirrors the source root:
+By default, kat's bundle mirrors the source root:
 
 ```text
 .okf/
