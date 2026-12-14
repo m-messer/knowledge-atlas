@@ -2,6 +2,7 @@
 # kat-resolve: print the OKF bundles that apply to a directory, per storage mode.
 # Usage: kat-resolve.sh [dir]   (defaults to $PWD)
 # Env:   KAT_SRC_ROOT  the source root that holds <org>/<repo> folders (default: ~/dev)
+#        The hub is the repo this script is in, so KAT_HOME is not needed here.
 set -euo pipefail
 
 SRC_ROOT="${KAT_SRC_ROOT:-$HOME/dev}"

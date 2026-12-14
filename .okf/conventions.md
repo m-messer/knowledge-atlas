@@ -3,7 +3,9 @@ type: reference
 title: kat conventions
 description: Structure, storage modes and concept types for the Knowledge Atlas.
 tags: [meta, conventions]
-timestamp: 2026-12-08
+generated:
+  by: process:okf-migrate
+  at: 2026-12-08
 ---
 
 # Conventions
